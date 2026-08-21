@@ -513,6 +513,34 @@ calculateArea(5, 10);
 
 // Part 4: Collaborative Technical Challenge
 
+function calculateTip (bill,tippercentage){
+    let getTip = bill * (tippercentage/100)
+    return getTip
+}
+
+let theTip = calculateTip(100,20)
+console.log(theTip)
+
+function formatedMessage (bill,thetip){
+    const totalBill = bill + thetip
+    console.log(`your tip is : $${theTip}\nyour bill is : $${bill}\ntotal amount to be paid is : $${totalBill}`)
+}
+
+formatedMessage(500,4)
+
+function totalBill(bill,thetip){
+    let sumTotal = bill + theTip
+    return sumTotal
+}
+
+let totalToBePayed = totalBill(900,5)
+
+function splitBill(totalToBePayed,numberOfPeople){
+    let sharedBill = totalToBePayed/numberOfPeople
+    console.log(sharedBill)
+}
+
+splitBill(900,2)
 
 // ACTIVITY 9: FUNCTIONS EXPRESSIONS AND ARROW FUNCTIONS
 // Part 1:
@@ -571,7 +599,20 @@ console.log(subtract(10, 4));
 //No Error Debugged
 
 // Part 4: Collaborative Technical Challenge
+//9
 
+const convertToDecimal = percentage => percentage/100
+
+console.log(convertToDecimal(25))
+
+const rectangleArea = (length,breath) => length*breath
+
+console.log(rectangleArea(4,9))
+
+
+const celsiusToFahrinheit =(degreecelsius) => (degreecelsius * 1.8) + 32
+
+console.log(celsiusToFahrinheit(100))
 
 //ACTIVITY 10: BUILD-A-PROGRAM CHALLENGE
 //Part 1:
@@ -618,5 +659,24 @@ let rawInput = " Kelechi ";
 console.log(`Welcome, ${formatName(rawInput)}!`); 
 //The outcome will be Welcome KELECHI!
 
-
 //Part 4: Collaborative Technical Challenge
+//10
+
+let itemName = prompt("what is the item name")
+let itemPrice = prompt("what is the item price")
+let quantity = prompt ("what is the quantity")
+
+convertedName = itemName.trim()
+convertedPrice = parseFloat(itemPrice)
+convertedQuuantity = parseInt(quantity)
+
+const subTotal = (convertedPrice,convertedQuuantity) => convertedPrice * convertedQuuantity
+
+let totalPrice = subTotal(convertedPrice,convertedQuuantity)
+
+let freeShipping = totalPrice >=  100 ? "you are entitled to free shipping" : "sorry no free shipping"
+
+let formattedReceipt = `RECEIPT\nitem name : ${itemName}\nprice : $${itemPrice}\nnumber of quantity : ${quantity}\ntotal amount paid : $${totalPrice}`
+console.log(formattedReceipt)
+alert (formattedReceipt)
+
